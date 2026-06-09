@@ -1,36 +1,40 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 🚀 SmmXodimAI
 
-## Getting Started
+**SmmXodimAI** — Instagram biznes sahifalari uchun avtomatlashtirilgan boshqaruv va AI yordamida kontentni tahlil qilish platformasi.
 
-First, run the development server:
+---
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+## 🛡 Privacy Policy & Data Deletion (Meta Required)
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Ushbu loyiha Meta platformasi qoidalariga muvofiq ishlab chiqilgan.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+### Privacy Policy
+Biz foydalanuvchilarning shaxsiy ma'lumotlarini qat'iy maxfiy saqlaymiz. Tizim Instagram Graph API orqali faqatgina kontentni tahlil qilish va nashr etish uchun zarur bo'lgan ruxsatlar doirasida ishlaydi. Biz hech qanday shaxsiy login/parol ma'lumotlarini bazamizda saqlamaymiz.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+### User Data Deletion Instructions
+Meta platformasi qoidalariga ko'ra, siz o'z Instagram akkauntingizni bizning ilovamizdan istalgan vaqtda uzib qo'yishingiz mumkin:
 
-## Learn More
+1. Instagram akkauntingizga kiring.
+2. **Settings and Activity** (Sozlamalar) bo'limiga o'ting.
+3. **Website Permissions** (Veb-sayt ruxsatlari) bo'limini tanlang.
+4. **Apps and Websites** (Ilovalar va veb-saytlar) qismiga kiring.
+5. **"SmmXodimAI"** ilovasini toping va **Remove** (O'chirish) tugmasini bosing.
 
-To learn more about Next.js, take a look at the following resources:
+Shundan so'ng, ilovamiz sizning Instagram ma'lumotlaringizga bo'lgan barcha kirish huquqlarini yo'qotadi. Ma'lumotlaringizni to'liq o'chirish bo'yicha so'rovlar uchun bizga **valijony04@gmail.com** elektron pochta manzili orqali murojaat qilishingiz mumkin.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+---
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## 🛠 Texnologiyalar
+- **Frontend:** Next.js
+- **Backend:** Django (Python)
+- **Integration:** Instagram Graph API, Facebook Business Login
 
-## Deploy on Vercel
+## 🚀 Getting Started
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+1. **Clone the repo:** `git clone https://github.com/VALIJONY/SmmXodimAi.git`
+2. **Install dependencies:** `npm install` (Frontend) va `pip install -r requirements.txt` (Backend).
+3. **Configure:** `.env` faylida `INSTAGRAM_APP_ID` va `INSTAGRAM_APP_SECRET` kalitlarini o'rnating.
+4. **Run:** Serverlarni ishga tushiring.
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+---
+*Developed by [Valijon Do‘sov](https://github.com/VALIJONY)*
